@@ -1,13 +1,13 @@
 # BIST Gunluk Sentiment Raporu - 2026-11-28
 
-Genel skor: -0.072 (negatif), haber adedi: 3
+Genel skor: -0.088 (negatif), haber adedi: 4
 Sinyal esigi: |skor| >= 0.20
 Bugun esigi asan anlamli haber/hisse sinyali yok.
 
 ## Gunluk Karar
 Karar: Bugun aksiyon gerektiren olay yok.
 Sonuc: Onemli olay yok; takip listesi bos.
-Akis: 3 haber, 2 hisse, 0 esik ustu hisse, 0 olay, 0 piyasa geneli aday
+Akis: 4 haber, 3 hisse, 0 esik ustu hisse, 0 olay, 0 piyasa geneli aday
 Oncelik seviyesi: yok
 
 ## Onemli Olay Ozeti
