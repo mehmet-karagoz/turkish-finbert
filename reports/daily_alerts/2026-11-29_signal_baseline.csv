@@ -1,0 +1,2 @@
+date,ticker,sentiment_score,news_count,history_days,baseline_mean,baseline_std,baseline_abs_p90,delta_from_mean,anomaly_z,anomaly_level
+2026-11-29,METEN,0.819178758720849,1,40,0.5060997472443758,0.36555974819059717,0.8191787587208494,0.3130790114764732,0.8564373211933571,normal
