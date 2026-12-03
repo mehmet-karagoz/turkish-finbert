@@ -1,0 +1,2 @@
+date,ticker,sentiment_score,news_count,history_days,baseline_mean,baseline_std,baseline_abs_p90,delta_from_mean,anomaly_z,anomaly_level
+2026-12-03,QUAGR,0.8230942064505188,1,11,0.021108252848094613,0.26349518077595535,0.1485501232645326,0.8019859536024242,3.04364562281819,unusual
