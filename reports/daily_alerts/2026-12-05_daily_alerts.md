@@ -1,13 +1,13 @@
 # BIST Gunluk Sentiment Raporu - 2026-12-05
 
-Genel skor: +0.143 (pozitif), haber adedi: 4
+Genel skor: +0.095 (pozitif), haber adedi: 5
 Sinyal esigi: |skor| >= 0.20
 Bugun orta/guclu olay sinyali var.
 
 ## Gunluk Karar
 Karar: Bugun yuksek oncelikli takip gerektiren olay var.
 Sonuc: Yuksek oncelikli olay var; detay kontrol edilmeli.
-Akis: 4 haber, 4 hisse, 3 esik ustu hisse, 3 olay, 0 piyasa geneli aday
+Akis: 5 haber, 5 hisse, 3 esik ustu hisse, 3 olay, 0 piyasa geneli aday
 Oncelik seviyesi: yuksek (82/100)
 
 ## Onemli Olay Ozeti
