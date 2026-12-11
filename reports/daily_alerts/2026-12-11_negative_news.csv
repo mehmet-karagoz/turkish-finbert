@@ -1,0 +1,2 @@
+date,ticker,source,title,text,url,language,published_at,prob_negative,prob_neutral,prob_positive,prediction,sentiment_score,confidence,impact_score
+2026-12-11,AKGRT,KAP,AKSİGORTA A.Ş. - Özel Durum Açıklaması (Genel),AKSİGORTA A.Ş. - Özel Durum Açıklaması (Genel). Özel Durum Açıklaması (Genel) Sel Olayının Etkileri Hakkında,https://www.kap.org.tr/tr/Bildirim/1710200,tr,2026-12-11T02:07:15+00:00,0.4205139413765617,0.4642474544055429,0.1152386042178952,neutral,-0.3052753371586664,0.4205139413765617,-0.3052753371586665
