@@ -1,0 +1,2 @@
+date,ticker,sentiment_score,news_count,history_days,baseline_mean,baseline_std,baseline_abs_p90,delta_from_mean,anomaly_z,anomaly_level
+2026-12-15,TNZTP,0.7498663572031932,1,17,0.23084259246753722,0.29057108134218185,0.7458486472245205,0.5190237647356559,1.7862196139348223,elevated
