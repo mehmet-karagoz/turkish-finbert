@@ -1,0 +1,2 @@
+date,ticker,sentiment_score,news_count,history_days,baseline_mean,baseline_std,baseline_abs_p90,delta_from_mean,anomaly_z,anomaly_level
+2026-12-20,ICUGS,0.2789105616236281,2,38,0.0034200683952913848,0.20683780317766548,0.2674879165238926,0.2754904932283367,1.3319155831088636,normal
