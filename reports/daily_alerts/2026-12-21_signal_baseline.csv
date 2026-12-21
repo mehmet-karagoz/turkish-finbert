@@ -1,0 +1,2 @@
+date,ticker,sentiment_score,news_count,history_days,baseline_mean,baseline_std,baseline_abs_p90,delta_from_mean,anomaly_z,anomaly_level
+2026-12-21,ASTOR,0.8535063836857583,1,32,0.30469113846648627,0.4197076127374433,0.8937883985568174,0.548815245219272,1.307613273058725,normal

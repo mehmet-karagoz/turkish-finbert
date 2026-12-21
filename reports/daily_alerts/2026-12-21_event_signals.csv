@@ -1,0 +1,2 @@
+event_id,tickers,primary_ticker,title,event_type,market_scope,news_count,avg_impact_score,confidence,materiality_score,signal_direction,signal_strength,reason,url,priority_score,priority_reason
+b3ca84197435,ASTOR,ASTOR,ASTOR ENERJİ A.Ş. - Yeni İş İlişkisi,contract_order,stock_specific,1,0.8535,0.8972,0.8089,positive,strong,positive; strong; contract_order; stock_specific; 1 haber,https://www.kap.org.tr/tr/Bildirim/1713979,77,aksiyon=takip et; guc=guclu; onem=0.81; gecmis=gecmise gore olagan
