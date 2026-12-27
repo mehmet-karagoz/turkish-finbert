@@ -1,0 +1,2 @@
+date,ticker,sentiment_score,news_count,history_days,baseline_mean,baseline_std,baseline_abs_p90,delta_from_mean,anomaly_z,anomaly_level
+2026-12-26,DYBNK,-0.0957641367393772,1,36,-0.007073160471933959,0.06544972635734074,0.0277432485802892,-0.08869097626744324,-1.3551007957345844,normal
