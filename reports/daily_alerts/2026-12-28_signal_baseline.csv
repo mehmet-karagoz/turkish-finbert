@@ -1,0 +1,2 @@
+date,ticker,sentiment_score,news_count,history_days,baseline_mean,baseline_std,baseline_abs_p90,delta_from_mean,anomaly_z,anomaly_level
+2026-12-28,UMPAS,0.0445925481480941,3,18,0.04155200942277807,0.2854750236363695,0.555913599707829,0.003040538725316032,0.010650804706435507,normal
