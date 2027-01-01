@@ -1,0 +1,2 @@
+date,ticker,sentiment_score,news_count,history_days,baseline_mean,baseline_std,baseline_abs_p90,delta_from_mean,anomaly_z,anomaly_level
+2027-01-01,TTRAK,-0.0073301946694434,1,16,-0.02363986561271836,0.09786619327787141,0.18920180772070055,0.016309670943274963,0.16665275716780897,normal
