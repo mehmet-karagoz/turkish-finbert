@@ -1,21 +1,21 @@
 # BIST Gunluk Sentiment Raporu - 2027-01-01
 
-Genel skor: -0.007 (notr), haber adedi: 1
+Genel skor: -0.067 (negatif), haber adedi: 4
 Sinyal esigi: |skor| >= 0.20
-Bugun esigi asan anlamli haber/hisse sinyali yok.
+Bugun esigi asan ancak zayif sinyaller var.
 
 ## Gunluk Karar
-Karar: Bugun aksiyon gerektiren olay yok.
-Sonuc: Onemli olay yok; takip listesi bos.
-Akis: 1 haber, 1 hisse, 0 esik ustu hisse, 0 olay, 0 piyasa geneli aday
-Oncelik seviyesi: yok
+Karar: Bugun oncelikli olay yok; sinyaller zayif.
+Sonuc: Oncelikli olay yok; sinyaller zayif.
+Akis: 4 haber, 2 hisse, 0 esik ustu hisse, 1 olay, 0 piyasa geneli aday
+Oncelik seviyesi: cok dusuk (24/100)
 
 ## Onemli Olay Ozeti
-- Veri yok
+- KSTUR: -0.221, oncelik 24/100, onem 0.31, weak | management | KUŞTUR KUŞADASI TURİZM ENDÜSTRİSİ A.Ş. - Özel Durum Açıklaması
 
 ## Aksiyon Ozeti
-Dagilim: aksiyon gerektiren olay yok
-- Veri yok
+Dagilim: 1 zayif sinyal
+- KSTUR: zayif sinyal | oncelik 24/100 | negatif -0.221 | yonetim/organizasyon haberi; finansal etki dolayli olabilir; olay gucu zayif, onem skoru 0.31; gecmise gore olagan.
 
 ## Gecmis Karsilastirma
 Ozet: Skor esigini asan hisse yok.
@@ -31,7 +31,7 @@ Ozet: Skor esigini asan hisse yok.
 - Veri yok
 
 ## En Guclu Negatif Haberler
-- Veri yok
+- KSTUR: -0.221 | KUŞTUR KUŞADASI TURİZM ENDÜSTRİSİ A.Ş. - Özel Durum Açıklaması
 
 ## Piyasa Geneli Aday Haberler
 - Veri yok
